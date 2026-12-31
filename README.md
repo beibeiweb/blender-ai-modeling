@@ -1,5 +1,7 @@
 # Blender AI Modeling Skills
 
+[简体中文](README.md) · [English](README.en.md)
+
 让 AI agent 在 Blender 里做**可编辑、可贴图、可动画**的 3D 资产，而不是只能看一帧的泥塑。
 
 两个配套 skill：

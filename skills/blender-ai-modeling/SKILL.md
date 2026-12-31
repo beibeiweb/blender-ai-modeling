@@ -5,6 +5,8 @@ description: 用 AI agent 在 Blender 里做可编辑、可贴图、可动画的
 
 # Blender AI 建模 Skill
 
+[简体中文](SKILL.md) · [English](SKILL.en.md)
+
 ## 你的任务定义
 
 你不是在生成一张“看起来像”的图片，也不是在捏一团泥。你在生产一个 **3D 资产**。合格资产必须同时满足：
